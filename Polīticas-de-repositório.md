@@ -8,7 +8,5 @@ Caso você queira contribuir conosco, siga as nossas políticas do repositório:
 
 * [Branches](/policies/branches.md)
 * [Commits](/policies/commits.md)
-
-- [Issues](/policies/issues.md)
-
-- [Pull Request](/policies/pull_requests.md)
+* [Issues](/policies/issues.md)
+* [Pull Request](/policies/pull_requests.md)
