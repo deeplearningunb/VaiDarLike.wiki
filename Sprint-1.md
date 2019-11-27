@@ -1,8 +1,8 @@
 * [Definições do Produto](https://github.com/deeplearningunb/VaiDarLike/wiki/Definições-de-Produto)
 
-* [Dataset utilizado](https://github.com/deeplearningunb/VaiDarLike/wiki/Definir-Rede-Neural);
+* Dataset utilizado;
 
-* Definir Rede Neural;
+* [Definir Rede Neural](https://github.com/deeplearningunb/VaiDarLike/wiki/Definir-Rede-Neural);
 
 * Cronograma;
 
