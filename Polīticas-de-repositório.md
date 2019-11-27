@@ -6,7 +6,7 @@
 
 Caso você queira contribuir conosco, siga as nossas políticas do repositório:
 
-* [Branches](/policies/branches.md)
-* [Commits](/policies/commits.md)
-* [Issues](/policies/issues.md)
-* [Pull Request](/policies/pull_requests.md)
+* [Branches](https://github.com/deeplearningunb/VaiDarLike/blob/master/policies/branches.md)
+* [Commits](https://github.com/deeplearningunb/VaiDarLike/blob/master/policies/commits.md)
+* [Issues](https://github.com/deeplearningunb/VaiDarLike/blob/master/policies/issues.md)
+* [Pull Request](https://github.com/deeplearningunb/VaiDarLike/blob/master/policies/pull_requests.md)
