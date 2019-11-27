@@ -1,6 +1,6 @@
 * [Definições do Produto](https://github.com/deeplearningunb/VaiDarLike/wiki/Definições-de-Produto)
 
-* Desenvolver algoritmo para Dataset
+* Dataset utilizado;
 
 * Definir Rede Neural;
 
