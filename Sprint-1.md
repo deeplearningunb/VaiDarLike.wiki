@@ -6,6 +6,6 @@
 
 * [Cronograma](https://github.com/deeplearningunb/VaiDarLike/wiki/Cronograma);
 
-* Riscos para o projeto;
+* [Riscos para o projeto](https://github.com/deeplearningunb/VaiDarLike/wiki/Riscos-para-o-projeto);
 
 * Detalhamento dos Recursos necessários para o Projeto.
