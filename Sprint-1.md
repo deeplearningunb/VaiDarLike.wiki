@@ -4,7 +4,7 @@
 
 * [Definir Rede Neural](https://github.com/deeplearningunb/VaiDarLike/wiki/Definir-Rede-Neural);
 
-* Cronograma;
+* [Cronograma](https://github.com/deeplearningunb/VaiDarLike/wiki/Cronograma);
 
 * Riscos para o projeto;
 
