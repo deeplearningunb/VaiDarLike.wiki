@@ -10,6 +10,5 @@
 * Ausência de membros do time;
 * Divergência de horários dos membros;
 * Dificuldade com tecnologias escolhidas;
-* Requisitos com alto nível de complexidade;
 * Problemas com ambiente de desenvolvimento;
 * Falhas de comunicação.
