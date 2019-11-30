@@ -9,6 +9,11 @@
     <sub>"Vai Dar Like?"</sub>
 </p>
 
+# Mas o que é o *YouTube*?
+<p align="justify"> &emsp;&emsp;<i>Youtube</i> é uma plataforma de compartilhamento de vídeos onde qualquer usuário pode assistir, compartilhar, dar <i>like</i>, comentar e dar upload dos seus próprios vídeos. Os serviços do <i>Youtube</i> podem ser acessados de qualquer plataforma que possua suporte para o <i>Youtube</i>.</p>
+<p align="justify"> &emsp;&emsp;Criado desde 2005 por três ex-funcionários do <i>PayPal</i> - Chad Hurley, Steve Chen e Jawed Karim, a plataforma ajuda milhões de pessoas a se interagirem em volta de conteúdos que elas têm em comum.</p>
+<p align="justify"> &emsp;&emsp;Os milhares de vídeos que são enviados para o <i>Youtube</i> diariamente possuem inúmeras maneiras de interação entre o produtor de conteúdo e o seu público, como <i>likes</i>, comentários e o compartilhamento de vídeo.</p>
+
 
 ### Como executar
 
