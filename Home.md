@@ -75,3 +75,16 @@ $ sudo docker-compose up
 **O computador pode demorar um pouco para executar todos os algoritmos**
 
 Caso queira parar o container, apenas pressione Ctrl + C e espere.
+
+| Aluno | Matrícula | *GitHub* |
+| --- | --- | --- |
+| Bruno Alves Félix | 16/0114705 | [Bruno-Felix](https://github.com/Bruno-Felix) |
+| Caio Vinícius Fernandes de Araújo | 17/0138798 | [caiovfernandes](https://github.com/caiovfernandes) |
+| Felipe Dias Soares Lima | 16/0006163 | [filypsdias](https://github.com/filypsdias) |
+| Guilherme Mendes Pereira | 17/0129411 | [guilherme-mendes](https://github.com/guilherme-mendes) |
+| Lucas Dutra Ferreira do Nascimento | 17/0050939 | [lucasdutraf](https://github.com/lucasdutraf) |
+| Lucas Fellipe Carvalho Moreira | 16/0133394 | [lucasfcm9](https://github.com/lucasfcm9) |
+
+<p align="center">
+    <img width="300" alt="logo" src="https://user-images.githubusercontent.com/40740008/69905506-3051aa00-1393-11ea-92f9-8d629fc16e77.gif">
+</p>
