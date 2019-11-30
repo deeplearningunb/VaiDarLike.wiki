@@ -2,8 +2,9 @@
 
 * Repositório dedicado a introduzir conhecimentos de _Deep Learning_  aplicados à *DataSets* disponibilizados pela plataforma [Youtube](https://www.youtube.com)
 
-
-![Logo](/images/logo.png)
+<p align="center">
+    <img width="300" alt="logo" src="https://user-images.githubusercontent.com/40740008/69905393-99382280-1391-11ea-9b94-4be24f0517e8.png">
+</p>
 
 <p align="center">
     <sub>"Vai Dar Like?"</sub>
