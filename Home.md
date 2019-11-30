@@ -3,7 +3,7 @@
 * Repositório dedicado a introduzir conhecimentos de _Deep Learning_  aplicados à *DataSets* disponibilizados pela plataforma [Youtube](https://www.youtube.com)
 
 
-![Logo](./images/video.png)
+![Logo](/images/logo.png)
 
 <p align="center">
     <sub>"Vai Dar Like?"</sub>
