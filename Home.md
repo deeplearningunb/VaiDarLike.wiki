@@ -2,9 +2,8 @@
 
 * Repositório dedicado a introduzir conhecimentos de _Deep Learning_  aplicados à *DataSets* disponibilizados pela plataforma [Youtube](https://www.youtube.com)
 
-<p align="center">
-    <img width="300" alt="logo" src="https://user-images.githubusercontent.com/40740008/69905393-99382280-1391-11ea-9b94-4be24f0517e8.png">
-</p>
+
+![Logo](/images/logo.png)
 
 <p align="center">
     <sub>"Vai Dar Like?"</sub>
@@ -14,6 +13,12 @@
 <p align="justify"> &emsp;&emsp;<i>Youtube</i> é uma plataforma de compartilhamento de vídeos onde qualquer usuário pode assistir, compartilhar, dar <i>like</i>, comentar e dar upload dos seus próprios vídeos. Os serviços do <i>Youtube</i> podem ser acessados de qualquer plataforma que possua suporte para o <i>Youtube</i>.</p>
 <p align="justify"> &emsp;&emsp;Criado desde 2005 por três ex-funcionários do <i>PayPal</i> - Chad Hurley, Steve Chen e Jawed Karim, a plataforma ajuda milhões de pessoas a se interagirem em volta de conteúdos que elas têm em comum.</p>
 <p align="justify"> &emsp;&emsp;Os milhares de vídeos que são enviados para o <i>Youtube</i> diariamente possuem inúmeras maneiras de interação entre o produtor de conteúdo e o seu público, como <i>likes</i>, comentários e o compartilhamento de vídeo.</p>
+
+# Sobre o **_Vai Dar Like_**
+Nosso algoritmo auxilia criadores de conteúdo do [YouTube](https://www.youtube.com) a criarem títulos para obter um maior engajamento em seus vídeos. Utilizamos para tal, um dataset com dados sobre vídeos que fizeram sucesso no YouTube. Processamos esses dados utilizando uma **Rede Neural Long Short Term Memory** que será explicada logo a seguir.
+
+<br>
+
 
 # Gerando títulos por *LSTM*
 
