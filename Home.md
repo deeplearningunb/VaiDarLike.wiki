@@ -1,5 +1,4 @@
 # VaiDarLike
-
 * Repositório dedicado a introduzir conhecimentos de _Deep Learning_  aplicados à *DataSets* disponibilizados pela plataforma [Youtube](https://www.youtube.com)
 
 
@@ -11,6 +10,7 @@
     <sub>"Vai Dar Like?"</sub>
 </p>
 
+
 # Mas o que é o *YouTube*?
 <p align="justify"> &emsp;&emsp;<i>Youtube</i> é uma plataforma de compartilhamento de vídeos onde qualquer usuário pode assistir, compartilhar, dar <i>like</i>, comentar e dar upload dos seus próprios vídeos. Os serviços do <i>Youtube</i> podem ser acessados de qualquer plataforma que possua suporte para o <i>Youtube</i>.</p>
 <p align="justify"> &emsp;&emsp;Criado desde 2005 por três ex-funcionários do <i>PayPal</i> - Chad Hurley, Steve Chen e Jawed Karim, a plataforma ajuda milhões de pessoas a se interagirem em volta de conteúdos que elas têm em comum.</p>
@@ -18,6 +18,10 @@
 
 # Sobre o **_Vai Dar Like_**
 Nosso algoritmo auxilia criadores de conteúdo do [YouTube](https://www.youtube.com) a criarem títulos para obter um maior engajamento em seus vídeos. Utilizamos para tal, um dataset com dados sobre vídeos que fizeram sucesso no YouTube. Processamos esses dados utilizando uma **Rede Neural Long Short Term Memory** que será explicada logo a seguir.
+
+<p align="center">
+    <img width="300" alt="logo" src="https://user-images.githubusercontent.com/40740008/69905506-3051aa00-1393-11ea-92f9-8d629fc16e77.gif">
+</p>
 
 <br>
 
@@ -76,6 +80,8 @@ $ sudo docker-compose up
 
 Caso queira parar o container, apenas pressione Ctrl + C e espere.
 
+<p align="center">
+
 | Aluno | Matrícula | *GitHub* |
 | --- | --- | --- |
 | Bruno Alves Félix | 16/0114705 | [Bruno-Felix](https://github.com/Bruno-Felix) |
@@ -85,6 +91,4 @@ Caso queira parar o container, apenas pressione Ctrl + C e espere.
 | Lucas Dutra Ferreira do Nascimento | 17/0050939 | [lucasdutraf](https://github.com/lucasdutraf) |
 | Lucas Fellipe Carvalho Moreira | 16/0133394 | [lucasfcm9](https://github.com/lucasfcm9) |
 
-<p align="center">
-    <img width="300" alt="logo" src="https://user-images.githubusercontent.com/40740008/69905506-3051aa00-1393-11ea-92f9-8d629fc16e77.gif">
 </p>
